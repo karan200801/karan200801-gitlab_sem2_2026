@@ -1,2 +1,2 @@
 This is VSC Assignment-2
-Git Assignment Repositor
+Git Assignment Repository - Conflict Branch
